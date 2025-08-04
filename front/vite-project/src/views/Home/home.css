@@ -1,0 +1,262 @@
+.home-container {
+  text-align: center;
+  padding: 2rem 1rem;
+  max-width: 1200px;
+  margin: 0 auto;
+  animation: fadeIn 0.8s ease-out;
+}
+
+.hero {
+  padding: 4rem 1rem 5rem;
+  margin-bottom: 3rem;
+  position: relative;
+  background: rgba(139, 69, 19, 0.15);
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+
+.hero::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: url("/images/violin-bg.jpg") center / cover no-repeat;
+  opacity: 0.15;
+  z-index: -1;
+}
+
+.hero::after {
+  content: "♪ ♫ ♪";
+  position: absolute;
+  bottom: 20px;
+  right: 30px;
+  font-size: 2rem;
+  color: rgba(218, 165, 32, 0.4);
+  font-family: serif;
+}
+
+.hero h1 {
+  font-size: 3.5rem;
+  color: #daa520;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+  margin-bottom: 1.5rem;
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+
+.hero p {
+  font-size: 1.5rem;
+  color: #f5f5dc;
+  max-width: 700px;
+  margin: 0 auto;
+  line-height: 1.6;
+  font-style: italic;
+}
+
+.about {
+  margin-bottom: 4rem;
+  padding: 2rem;
+  background: rgba(139, 69, 19, 0.1);
+  border-radius: 15px;
+  border-left: 4px solid #daa520;
+  text-align: left;
+}
+
+.about h2 {
+  font-size: 2.2rem;
+  color: #daa520;
+  margin-bottom: 1.5rem;
+  text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.3);
+}
+
+.about p {
+  font-size: 1.1rem;
+  color: #f5f5dc;
+  line-height: 1.8;
+}
+
+.benefits {
+  margin-bottom: 4rem;
+  padding: 3rem 2rem;
+  background: rgba(139, 69, 19, 0.1);
+  border-radius: 15px;
+  position: relative;
+  overflow: hidden;
+}
+
+.benefits::before {
+  content: "🎻";
+  position: absolute;
+  top: 20px;
+  right: 30px;
+  font-size: 3rem;
+  opacity: 0.2;
+}
+
+.benefits h2 {
+  font-size: 2.2rem;
+  color: #daa520;
+  margin-bottom: 2rem;
+  text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.3);
+}
+
+.benefits ul {
+  list-style: none;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1.5rem;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.benefits li {
+  background: rgba(218, 165, 32, 0.1);
+  padding: 1.5rem;
+  border-radius: 10px;
+  font-size: 1.1rem;
+  color: #f5f5dc;
+  transition: all 0.3s ease;
+  border: 1px solid rgba(218, 165, 32, 0.2);
+  display: flex;
+  align-items: center;
+  text-align: left;
+}
+
+.benefits li:hover {
+  transform: translateY(-5px);
+  background: rgba(218, 165, 32, 0.15);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+}
+
+.gallery {
+  margin-bottom: 4rem;
+}
+
+.gallery h2 {
+  font-size: 2.2rem;
+  color: #daa520;
+  margin-bottom: 2rem;
+  text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.3);
+}
+
+.gallery-images {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 1.5rem;
+}
+
+.gallery-images img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+  border-radius: 10px;
+  transition: all 0.3s ease;
+  border: 3px solid rgba(139, 69, 19, 0.3);
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+.gallery-images img:hover {
+  transform: scale(1.03);
+  border-color: #daa520;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
+}
+
+.cta {
+  padding: 4rem 2rem;
+  background: linear-gradient(135deg, rgba(139, 69, 19, 0.3), rgba(218, 165, 32, 0.3));
+  border-radius: 15px;
+  margin-bottom: 2rem;
+  position: relative;
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+
+.cta::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: url("/images/violin-pattern.jpg") center / cover no-repeat;
+  opacity: 0.05;
+  z-index: -1;
+}
+
+.cta h2 {
+  font-size: 2.5rem;
+  color: #daa520;
+  margin-bottom: 1rem;
+  text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.3);
+}
+
+.cta p {
+  font-size: 1.2rem;
+  color: #f5f5dc;
+  margin-bottom: 2rem;
+  max-width: 600px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.cta button {
+  padding: 1.2rem 2.5rem;
+  font-size: 1.2rem;
+  background: linear-gradient(45deg, #daa520, #b8860b);
+  color: #2c1810;
+  border: none;
+  border-radius: 50px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: all 0.3s ease;
+  box-shadow: 0 5px 15px rgba(218, 165, 32, 0.4);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.cta button:hover {
+  background: linear-gradient(45deg, #b8860b, #daa520);
+  transform: translateY(-3px);
+  box-shadow: 0 8px 25px rgba(218, 165, 32, 0.5);
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.about,
+.benefits,
+.gallery,
+.cta {
+  opacity: 0;
+  animation: fadeIn 0.8s ease-out forwards;
+}
+
+.about {
+  animation-delay: 0.2s;
+}
+
+.benefits {
+  animation-delay: 0.4s;
+}
+
+.gallery {
+  animation-delay: 0.6s;
+}
+
+.cta {
+  animation-delay: 0.8s;
+}
+
+

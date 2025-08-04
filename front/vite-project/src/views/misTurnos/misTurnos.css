@@ -1,0 +1,259 @@
+.mis-turnos {
+  max-width: 800px;
+  margin: 2rem auto;
+  padding: 2rem;
+  animation: fadeIn 0.6s ease-out;
+  background: rgba(139, 69, 19, 0.05);
+  border-radius: 15px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+}
+
+.mis-turnos h1 {
+  font-size: 2.8rem;
+  color: #daa520;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+  margin-bottom: 1.5rem;
+  text-align: center;
+  font-weight: bold;
+  letter-spacing: 2px;
+  position: relative;
+  padding-bottom: 1rem;
+}
+
+.mis-turnos h1::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 100px;
+  height: 3px;
+  background: linear-gradient(90deg, transparent, rgba(218, 165, 32, 0.7), transparent);
+}
+
+.refresh-btn {
+  background: linear-gradient(45deg, #8b4513, #a0522d);
+  color: #f5f5dc;
+  margin-bottom: 2rem;
+  padding: 0.8rem 1.5rem;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  letter-spacing: 1px;
+  font-family: inherit;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-left: auto;
+  margin-right: auto;
+  box-shadow: 0 4px 10px rgba(139, 69, 19, 0.3);
+}
+
+.refresh-btn:hover {
+  background: linear-gradient(45deg, #a0522d, #8b4513);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 15px rgba(139, 69, 19, 0.4);
+}
+
+.turno-section {
+  margin-bottom: 2rem;
+  border-radius: 12px;
+  overflow: hidden;
+  background: rgba(139, 69, 19, 0.1);
+  border: 1px solid rgba(218, 165, 32, 0.2);
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+}
+
+.turno-section[open] {
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+}
+
+.turno-summary {
+  padding: 1.2rem 1.5rem;
+  font-size: 1.3rem;
+  font-weight: bold;
+  color: #daa520;
+  background: rgba(139, 69, 19, 0.2);
+  cursor: pointer;
+  transition: all 0.3s ease;
+  position: relative;
+  list-style: none;
+  display: flex;
+  align-items: center;
+}
+
+.turno-summary::-webkit-details-marker {
+  display: none;
+}
+
+.turno-summary::after {
+  content: "▼";
+  position: absolute;
+  right: 1.5rem;
+  font-size: 0.8rem;
+  transition: transform 0.3s ease;
+}
+
+details[open] .turno-summary::after {
+  transform: rotate(180deg);
+}
+
+.turno-summary:hover {
+  background: rgba(139, 69, 19, 0.25);
+}
+
+.turno-card {
+  margin: 1.5rem;
+  padding: 1.5rem;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+.turno-card::before {
+  content: "♪";
+  position: absolute;
+  top: 10px;
+  right: 15px;
+  font-size: 1.5rem;
+  opacity: 0.2;
+  color: #daa520;
+}
+
+.turno-card.activo {
+  background: rgba(72, 187, 120, 0.1);
+  border: 1px solid rgba(72, 187, 120, 0.3);
+}
+
+.turno-card.cancelado {
+  background: rgba(229, 62, 62, 0.05);
+  border: 1px solid rgba(229, 62, 62, 0.2);
+  opacity: 0.8;
+}
+
+.turno-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+.turno-card p {
+  margin-bottom: 0.8rem;
+  font-size: 1.1rem;
+  color: #f5f5dc;
+}
+
+.turno-card strong {
+  color: #daa520;
+  font-weight: bold;
+  margin-right: 0.5rem;
+}
+
+.cancel-btn {
+  background: linear-gradient(45deg, #cd5c5c, #dc143c);
+  color: #f5f5dc;
+  padding: 0.8rem 1.5rem;
+  font-size: 0.9rem;
+  border: none;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  font-family: inherit;
+  margin-top: 0.5rem;
+  box-shadow: 0 4px 10px rgba(220, 20, 60, 0.2);
+}
+
+.cancel-btn:hover {
+  background: linear-gradient(45deg, #dc143c, #cd5c5c);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 15px rgba(220, 20, 60, 0.3);
+}
+
+.no-turnos {
+  text-align: center;
+  font-size: 1.1rem;
+  color: rgba(245, 245, 220, 0.7);
+  font-style: italic;
+  padding: 2rem;
+  background: rgba(139, 69, 19, 0.05);
+  border-radius: 8px;
+  margin: 1.5rem;
+  border: 1px dashed rgba(218, 165, 32, 0.2);
+}
+
+.loading,
+.error {
+  text-align: center;
+  font-size: 1.3rem;
+  padding: 3rem;
+  margin: 2rem auto;
+  max-width: 500px;
+  border-radius: 10px;
+  animation: pulse 1.5s infinite alternate;
+}
+
+.loading {
+  background: rgba(218, 165, 32, 0.1);
+  color: #daa520;
+  border: 2px solid rgba(218, 165, 32, 0.3);
+}
+
+.loading::before {
+  content: "🎻";
+  display: block;
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+  animation: spin 3s linear infinite;
+}
+
+.error {
+  background: rgba(220, 20, 60, 0.1);
+  color: #ff6b6b;
+  border: 2px solid rgba(220, 20, 60, 0.3);
+}
+
+.error::before {
+  content: "⚠️";
+  display: block;
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes pulse {
+  from {
+    opacity: 0.8;
+    transform: scale(0.98);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}

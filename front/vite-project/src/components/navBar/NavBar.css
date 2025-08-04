@@ -1,0 +1,160 @@
+.navbar {
+  background: linear-gradient(to right, rgba(44, 24, 16, 0.95), rgba(74, 44, 26, 0.95));
+  height: 80px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: sticky;
+  top: 0;
+  z-index: 999;
+  box-shadow: 0 2px 15px rgba(0, 0, 0, 0.3);
+  border-bottom: 2px solid rgba(218, 165, 32, 0.3);
+}
+
+.navbar-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  max-width: 1300px;
+  padding: 0 2rem;
+}
+
+.navbar-logo {
+  color: #daa520;
+  font-size: 2rem;
+  font-weight: bold;
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+  font-family: "Georgia", serif;
+  letter-spacing: 1px;
+  text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.5);
+  position: relative;
+}
+
+.navbar-logo::before {
+  content: "🎻";
+  font-size: 1.5rem;
+  margin-right: 0.5rem;
+}
+
+.nav-menu {
+  display: flex;
+  align-items: center;
+  list-style: none;
+  text-align: center;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-item {
+  height: 80px;
+  position: relative;
+}
+
+.nav-links {
+  color: #f5f5dc;
+  display: flex;
+  align-items: center;
+  text-decoration: none;
+  padding: 0 1.5rem;
+  height: 100%;
+  font-size: 1.1rem;
+  transition: all 0.3s ease;
+  position: relative;
+}
+
+.nav-links::after {
+  content: "";
+  position: absolute;
+  bottom: 25px;
+  left: 50%;
+  width: 0;
+  height: 2px;
+  background: #daa520;
+  transition: all 0.3s ease;
+  transform: translateX(-50%);
+}
+
+.nav-links:hover {
+  color: #daa520;
+}
+
+.nav-links:hover::after {
+  width: 60%;
+}
+
+.logout-btn {
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-family: inherit;
+  font-size: 1.1rem;
+  padding: 0 1.5rem;
+  color: #f5f5dc;
+  transition: all 0.3s ease;
+  position: relative;
+}
+
+.logout-btn::after {
+  content: "";
+  position: absolute;
+  bottom: 25px;
+  left: 50%;
+  width: 0;
+  height: 2px;
+  background: #e53e3e;
+  transition: all 0.3s ease;
+  transform: translateX(-50%);
+}
+
+.logout-btn:hover {
+  color: #e53e3e;
+}
+
+.logout-btn:hover::after {
+  width: 60%;
+}
+
+@keyframes float {
+  0% {
+    transform: translateY(0) rotate(0deg);
+    opacity: 0;
+  }
+  50% {
+    opacity: 0.6;
+  }
+  100% {
+    transform: translateY(-60px) rotate(20deg);
+    opacity: 0;
+  }
+}
+
+.navbar::after {
+  content: "♪";
+  position: absolute;
+  bottom: 10px;
+  right: 30px;
+  font-size: 1.5rem;
+  color: rgba(218, 165, 32, 0.3);
+  animation: float 4s ease-in-out infinite;
+}
+
+.navbar::before {
+  content: "♫";
+  position: absolute;
+  bottom: 10px;
+  left: 30px;
+  font-size: 1.5rem;
+  color: rgba(218, 165, 32, 0.3);
+  animation: float 5s ease-in-out infinite 1s;
+}
+
+.nav-links.active {
+  color: #daa520;
+}
+
+.nav-links.active::after {
+  width: 60%;
+}

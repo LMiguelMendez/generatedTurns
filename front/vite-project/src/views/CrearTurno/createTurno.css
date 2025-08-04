@@ -1,0 +1,95 @@
+.create-turno {
+  max-width: 500px;
+  margin: 3rem auto;
+  padding: 3rem;
+  background: rgba(139, 69, 19, 0.2);
+  border-radius: 15px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+  border: 2px solid rgba(218, 165, 32, 0.3);
+  backdrop-filter: blur(10px);
+  animation: fadeIn 0.6s ease-out;
+}
+
+.create-turno::before {
+  content: "🎻";
+  font-size: 3rem;
+  display: block;
+  text-align: center;
+  margin-bottom: 1rem;
+  opacity: 0.7;
+}
+
+.create-turno h1 {
+  font-size: 2.5rem;
+  text-align: center;
+  margin-bottom: 2rem;
+  color: #daa520;
+  text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.5);
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.form-group label {
+  font-weight: bold;
+  color: #daa520;
+  font-size: 1.1rem;
+}
+
+.form-control {
+  padding: 1rem;
+  border: 2px solid rgba(218, 165, 32, 0.4);
+  border-radius: 8px;
+  background: rgba(245, 245, 220, 0.1);
+  color: #f5f5dc;
+  font-size: 1.1rem;
+  font-family: inherit;
+  transition: all 0.3s ease;
+}
+
+.form-control:focus {
+  outline: none;
+  border-color: #daa520;
+  background: rgba(245, 245, 220, 0.2);
+  box-shadow: 0 0 10px rgba(218, 165, 32, 0.3);
+}
+
+.error-message {
+  color: #ff6b6b;
+  font-size: 0.9rem;
+  margin-top: 0.3rem;
+  font-style: italic;
+}
+
+.submit-btn {
+  padding: 1rem 2rem;
+  border: none;
+  border-radius: 8px;
+  font-size: 1.1rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  font-family: inherit;
+  background: linear-gradient(45deg, #daa520, #b8860b);
+  color: #2c1810;
+  box-shadow: 0 4px 15px rgba(218, 165, 32, 0.3);
+  width: 100%;
+}
+
+.submit-btn:hover {
+  background: linear-gradient(45deg, #b8860b, #daa520);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(218, 165, 32, 0.4);
+}
+
+.submit-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+  transform: none;
+}
